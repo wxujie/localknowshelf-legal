@@ -178,7 +178,10 @@
     <tr><td><code>ACCESS_NETWORK_STATE</code></td><td>Pause a model download when the network drops, and resume it later instead of failing.</td></tr>
     <tr><td><code>WAKE_LOCK</code></td><td>Keep the CPU awake during a long model download or a long answer so the task is not cut off.</td></tr>
     <tr><td><code>com.android.vending.BILLING</code></td><td>Offer and restore the one-time Pro purchase through Google Play.</td></tr>
-    <tr><td><code>CAMERA</code></td><td>Only when you start an OCR scan (Pro): live viewfinder, on-device document border detection and photo capture. Frames are processed on-device and never uploaded. The camera is optional (<code>android.hardware.camera.any</code>, <code>required=false</code>); you can import a photo instead.</td></tr>
+    <tr><td><code>CAMERA</code></td><td>Only when you start an OCR scan (Pro): live viewfinder, on-device document border detection and photo capture. Frames are processed on-device and never uploaded. The camera is optional (<code>android.hardware.camera.any</code> and <code>android.hardware.camera</code>, <code>required=false</code>); you can import a photo instead.</td></tr>
+    <tr><td><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_DATA_SYNC</code></td><td>Declared by bundled Android libraries (the LiteRT on-device AI runtime and WorkManager) for background model-related and indexing work. The app does not request notification permission and shows model download progress in its own screen.</td></tr>
+    <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>Used by WorkManager to reschedule pending local indexing jobs after a device restart; no data leaves the device.</td></tr>
+    <tr><td><code>com.localknowshelf.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code></td><td>An app-private signature permission added by AndroidX to protect internal broadcasts; it grants no access to user data.</td></tr>
   </table>
   <p>The app does <strong>not</strong> request storage, microphone, location, contacts or notification permission. Documents are opened through the Android system file picker, which grants the app access to the single file you chose; no broad storage access is requested. For OCR you can also pick one image through the system photo picker, and the app receives only that image. <code>CAMERA</code> is requested at runtime the first time you open the OCR viewfinder; if you decline, the rest of the app keeps working and you can still import a photo.</p>
 
@@ -279,7 +282,10 @@
     <tr><td><code>ACCESS_NETWORK_STATE</code></td><td>断网时暂停模型下载，恢复后继续，而不是直接失败。</td></tr>
     <tr><td><code>WAKE_LOCK</code></td><td>长时间下载模型或生成长回答时保持 CPU 运行，避免任务被中断。</td></tr>
     <tr><td><code>com.android.vending.BILLING</code></td><td>通过 Google Play 提供并恢复一次性 Pro 购买。</td></tr>
-    <tr><td><code>CAMERA</code></td><td>仅在你开始 OCR 扫描（Pro）时使用：实时取景、端侧文档边框检测与拍照。相机画面只在设备上处理，绝不上传。相机为可选硬件（<code>android.hardware.camera.any</code>，<code>required=false</code>），你也可以改为导入图片。</td></tr>
+    <tr><td><code>CAMERA</code></td><td>仅在你开始 OCR 扫描（Pro）时使用：实时取景、端侧文档边框检测与拍照。相机画面只在设备上处理，绝不上传。相机为可选硬件（<code>android.hardware.camera.any</code> 与 <code>android.hardware.camera</code>，<code>required=false</code>），你也可以改为导入图片。</td></tr>
+    <tr><td><code>FOREGROUND_SERVICE</code>、<code>FOREGROUND_SERVICE_DATA_SYNC</code></td><td>由内置 Android 库（LiteRT 端侧 AI 运行时与 WorkManager）声明，用于后台模型相关与索引工作。应用不申请通知权限，模型下载进度在应用界面内显示。</td></tr>
+    <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>由 WorkManager 用于设备重启后恢复尚未完成的本地索引任务；数据不离开设备。</td></tr>
+    <tr><td><code>com.localknowshelf.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code></td><td>AndroidX 添加的应用私有签名权限，用于保护应用内部广播，不授予对用户数据的访问。</td></tr>
   </table>
   <p>应用<strong>不申请</strong>存储、麦克风、位置、通讯录或通知权限。文档通过 Android 系统文件选择器打开，系统只授予你所选那一个文件的访问权，应用不申请宽泛的存储权限。OCR 选图通过系统图片选择器，应用只接收你所选的那一张图片。<code>CAMERA</code> 会在你首次打开 OCR 取景时于运行时申请；拒绝后应用其他功能照常可用，仍可选择图片识别。</p>
 
