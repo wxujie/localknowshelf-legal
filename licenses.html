@@ -47,7 +47,7 @@
 <main class="wrap">
 <section lang="en">
   <h2>English</h2>
-  <p class="updated">App version 0.1.0 · list updated 14 December 2026</p>
+  <p class="updated">App version 0.1.1 · list updated 16 December 2026</p>
 
   <p>LocalKnowShelf itself is licensed under the <strong>Apache License 2.0</strong>. It is built with the open-source components below. Full licence texts are available at the links; where a component ships its own notice file, that notice applies.</p>
 
@@ -81,8 +81,12 @@
     <tr><td>LiteRT-LM (Google AI Edge)</td><td>0.20.1</td><td>Apache-2.0</td></tr>
     <tr><td>Gemma 4 E2B it (on-device chat model, optional download)</td><td>—</td><td>Gemma Terms of Use</td></tr>
     <tr><td>EmbeddingGemma 2 Text 270M (on-device embedding model, optional download)</td><td>—</td><td>Gemma Terms of Use</td></tr>
+    <tr><td>OpenCV (document border detection and perspective crop)</td><td>4.12.0</td><td>Apache-2.0</td></tr>
+    <tr><td>ONNX Runtime (Microsoft)</td><td>1.22.0</td><td>MIT</td></tr>
+    <tr><td>PP-OCRv6 Tiny / Small (PaddleOCR text detection and recognition models, optional download)</td><td>—</td><td>Apache-2.0</td></tr>
+    <tr><td>UVDoc (PaddleOCR document unwarping model, optional download)</td><td>—</td><td>Apache-2.0</td></tr>
   </table>
-  <p class="note">The models are not bundled in the APK. They are downloaded only when you choose to install them, and are used on your device under the Gemma Terms of Use. Model weights remain subject to those terms; this page does not grant any additional rights to them.</p>
+  <p class="note">The models are not bundled in the APK. They are downloaded only when you choose to install them. Gemma models are used under the Gemma Terms of Use; PP-OCRv6 and UVDoc are licensed under Apache-2.0. Model weights remain subject to their own terms; this page does not grant any additional rights to them.</p>
 
   <h3>Google Play services</h3>
   <table>
@@ -102,7 +106,7 @@
 
 <section lang="zh-CN">
   <h2>简体中文</h2>
-  <p class="updated">应用版本 0.1.0 · 清单更新于 2026 年 12 月 14 日</p>
+  <p class="updated">应用版本 0.1.1 · 清单更新于 2026 年 12 月 16 日</p>
 
   <p>LocalKnowShelf 本体采用 <strong>Apache License 2.0</strong> 许可。应用使用了下列开源组件；完整许可文本见上方链接，组件自带 NOTICE 文件的，以该文件为准。</p>
 
@@ -113,8 +117,8 @@
   <p>OkHttp（Apache-2.0）、Coil（Apache-2.0）、Apache PDFBox Android 版（Apache-2.0）、Apache Commons Compress（Apache-2.0）、jsoup（MIT）、kXML2（BSD 风格）、commonmark-java（BSD-2-Clause）、compose-richtext（Apache-2.0）。</p>
 
   <h3>端侧 AI</h3>
-  <p>LiteRT-LM（Apache-2.0）、Gemma 4 E2B it 对话模型与 EmbeddingGemma 2 Text 270M 嵌入模型（Gemma Terms of Use）。</p>
-  <p class="note">模型不随安装包分发，只在你主动安装时下载，并依据 Gemma 使用条款在你的设备上运行。模型权重仍受该条款约束，本页不授予其额外权利。</p>
+  <p>LiteRT-LM（Apache-2.0）、OpenCV 4.12.0（Apache-2.0）、ONNX Runtime 1.22.0（MIT）、Gemma 4 E2B it 对话模型与 EmbeddingGemma 2 Text 270M 嵌入模型（Gemma Terms of Use）、PP-OCRv6 Tiny / Small 与 UVDoc 模型（Apache-2.0）。</p>
+  <p class="note">模型不随安装包分发，只在你主动安装时下载。Gemma 模型依据 Gemma 使用条款运行，PP-OCRv6 与 UVDoc 依据 Apache-2.0 许可使用。模型权重仍受各自条款约束，本页不授予其额外权利。</p>
 
   <h3>Google Play 服务</h3>
   <p>Google Play Billing Library 9.1.0，适用 Google Play SDK 条款 / Android SDK 许可协议。</p>
