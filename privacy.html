@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LocalKnowShelf — Privacy Policy / 隐私政策</title>
+<meta name="description" content="LocalKnowShelf privacy policy: your documents, questions and keys stay on your device.">
+<style>
+  :root {
+    --navy: #091E32;
+    --navy-soft: #12293F;
+    --teal: #2FB6A8;
+    --amber: #E8A33D;
+    --ink: #10161D;
+    --body: #33404E;
+    --muted: #6B7785;
+    --line: #E2E7EC;
+    --bg: #F7F9FB;
+    --card: #FFFFFF;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC", "PingFang SC",
+                 "Hiragino Sans GB", "Microsoft YaHei", Roboto, Arial, sans-serif;
+    color: var(--body);
+    background: var(--bg);
+    line-height: 1.7;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+  }
+  header.hero {
+    background: var(--navy);
+    color: #EAEFF4;
+    padding: 56px 24px 44px;
+  }
+  .wrap { max-width: 820px; margin: 0 auto; }
+  .brand { display: flex; align-items: center; gap: 14px; margin-bottom: 26px; }
+  .brand img { width: 52px; height: 52px; border-radius: 14px; }
+  .brand span { font-weight: 650; letter-spacing: .2px; font-size: 17px; }
+  h1 { font-size: 34px; line-height: 1.25; margin: 0 0 10px; font-weight: 680; letter-spacing: -.4px; }
+  .hero p.sub { margin: 0; color: #A9B9C8; font-size: 15px; }
+  .langs { margin-top: 22px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .langs a {
+    display: inline-block; padding: 6px 14px; border-radius: 999px;
+    border: 1px solid rgba(255,255,255,.22); color: #DFE8F0;
+    text-decoration: none; font-size: 13.5px;
+  }
+  .langs a:hover { background: rgba(255,255,255,.08); }
+  main { padding: 40px 24px 72px; }
+  section.lang { background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+                 padding: 34px 34px 26px; margin-bottom: 28px; }
+  h2 { font-size: 24px; color: var(--ink); margin: 0 0 6px; letter-spacing: -.2px; }
+  h2 + .updated { color: var(--muted); font-size: 13.5px; margin: 0 0 26px; }
+  h3 { font-size: 17px; color: var(--ink); margin: 30px 0 8px; }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 14px; padding-left: 20px; }
+  li { margin: 4px 0; }
+  strong { color: var(--ink); }
+  .summary {
+    background: #F1F7F6; border-left: 3px solid var(--teal);
+    padding: 16px 18px; border-radius: 0 10px 10px 0; margin: 0 0 26px;
+  }
+  .summary p:last-child { margin-bottom: 0; }
+  table { width: 100%; border-collapse: collapse; margin: 10px 0 20px; font-size: 14.5px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: #F3F6F9; color: var(--ink); font-weight: 620; font-size: 13.5px; }
+  code {
+    background: #F0F3F6; padding: 1px 6px; border-radius: 5px;
+    font-size: 13.5px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  .note {
+    font-size: 14px; color: var(--muted); border-top: 1px solid var(--line);
+    margin-top: 26px; padding-top: 16px;
+  }
+  a { color: #157F76; }
+  footer { color: var(--muted); font-size: 13.5px; text-align: center; padding: 0 24px 48px; }
+  @media (max-width: 600px) {
+    header.hero { padding: 40px 18px 34px; }
+    h1 { font-size: 27px; }
+    main { padding: 26px 14px 56px; }
+    section.lang { padding: 24px 18px 18px; border-radius: 12px; }
+    table { font-size: 13.5px; }
+    th, td { padding: 8px 9px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand">
+      <img src="icon.png" alt="LocalKnowShelf icon">
+      <span>LocalKnowShelf</span>
+    </div>
+    <h1>Privacy Policy<br>隐私政策</h1>
+    <p class="sub">Your documents, questions and keys stay on your device.<br>你的文档、提问与密钥留在你的设备上。</p>
+    <div class="langs">
+      <a href="#en">English</a>
+      <a href="#zh">简体中文</a>
+      <a href="terms.html">Terms of Service / 服务协议</a>
+      <a href="index.html">All policies / 全部文档</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- ============================== ENGLISH ============================== -->
+<section class="lang" id="en" lang="en">
+  <h2>Privacy Policy</h2>
+  <p class="updated">Last updated: 16 December 2026 · Applies to LocalKnowShelf for Android (package <code>com.localknowshelf</code>), version 0.1.0 and later.</p>
+
+  <div class="summary">
+    <p><strong>In one sentence:</strong> LocalKnowShelf is a local-first knowledge library. Your documents, extracted text, embeddings, questions and answers are processed and stored on your device. We do not operate a server and we do not collect, sell or share your data.</p>
+    <p>There are exactly three situations in which data leaves your device, and you control all three: downloading an AI model, optionally connecting your own LLM endpoint, and buying Pro through Google Play.</p>
+  </div>
+
+  <h3>1. Who we are</h3>
+  <p>LocalKnowShelf is developed and published by <strong>Wang Xujie (王旭杰)</strong>, an individual developer. For any privacy question, contact <a href="mailto:wxujie666@gmail.com">wxujie666@gmail.com</a>.</p>
+  <p>This policy covers the Android application only. It does not cover Google Play itself, your device manufacturer's services, or any third-party service you choose to connect.</p>
+
+  <h3>2. What stays on your device</h3>
+  <p>All of the following is stored in the app's private storage on your device. It is not uploaded to us, because there is no "us" server to upload it to:</p>
+  <ul>
+    <li><strong>Documents you import</strong> — the original file plus the text, sections and chunks extracted from it;</li>
+    <li><strong>Embeddings and indexes</strong> — vectors generated on-device by the embedding model;</li>
+    <li><strong>Questions, answers and citations</strong> — your chat threads and the excerpts they reference;</li>
+    <li><strong>Settings</strong> — language, search preferences, your optional remote-LLM configuration;</li>
+    <li><strong>Downloaded models</strong> — the on-device language model and embedding model files.</li>
+  </ul>
+  <p>Document reading, text extraction, embedding, retrieval and answer generation all run on your device using the on-device model. <strong>No document content or question is sent to us at any time.</strong></p>
+
+  <h3>3. When data leaves your device</h3>
+  <table>
+    <tr><th>Situation</th><th>What is transmitted</th><th>To whom</th><th>When</th></tr>
+    <tr>
+      <td>Downloading an AI model</td>
+      <td>An HTTPS request for a model file, including your IP address and standard HTTP headers</td>
+      <td>Hugging Face (<code>huggingface.co</code>)</td>
+      <td>Only when you start a model download, or resume an interrupted one</td>
+    </tr>
+    <tr>
+      <td>Optional remote LLM ("Bring Your Own Key")</td>
+      <td>The question you typed, plus the document excerpts retrieved as evidence for that question</td>
+      <td>The endpoint you configure — your own machine, your LAN, or a cloud provider you choose</td>
+      <td>Only if you turn on remote LLM and send a question; off by default</td>
+    </tr>
+    <tr>
+      <td>Buying Pro</td>
+      <td>Purchase request, product ID and your Google account's purchase state</td>
+      <td>Google Play Billing (Google)</td>
+      <td>Only when you open the Pro page or buy / restore a purchase</td>
+    </tr>
+  </table>
+
+  <p><strong>Remote LLM is optional and off by default.</strong> If you enable it, the app sends your question and the retrieved excerpts directly to the endpoint you entered. That endpoint may be a cloud service, in which case its operator receives that content and its own privacy policy applies. We do not proxy, log or retain this traffic. You can remove the configuration at any time in Settings; removing it stops all such requests.</p>
+  <p>The app accepts <code>http://</code> only for loopback and private network addresses (for example a local Ollama or LM Studio instance). Public hosts must use <code>https://</code>, so an API key is never sent in clear text over the internet.</p>
+  <p><strong>Google Play Billing.</strong> Payments are processed by Google. We never see your name, card or address. The app receives only the product ID, purchase state and purchase token, and stores the token locally so Pro keeps working offline and can be reconciled with Google Play on the next connection. Google's handling of payment data is governed by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+  <p><strong>Links you tap.</strong> Opening the privacy policy or a licence page hands the URL to your browser; that browser's own privacy policy applies from then on.</p>
+
+  <h3>4. What we do not do</h3>
+  <ul>
+    <li>No account, sign-in, e-mail address or phone number is required or requested.</li>
+    <li>No analytics, telemetry, advertising or attribution SDK is included.</li>
+    <li>No crash reports are uploaded — the app has no crash-reporting integration.</li>
+    <li>No advertising ID, device ID, location, contacts, calendar, photos or microphone access is requested or read.</li>
+    <li>No document, question, answer or derived index is ever uploaded to us.</li>
+    <li>No web search or web page fetching is performed by this version. (The app contains an unreleased search module that is not connected to any user interface and makes no requests.)</li>
+  </ul>
+
+  <h3>5. Android permissions</h3>
+  <table>
+    <tr><th>Permission</th><th>Why it is needed</th></tr>
+    <tr><td><code>INTERNET</code></td><td>Download model files; optionally reach the LLM endpoint you configure.</td></tr>
+    <tr><td><code>ACCESS_NETWORK_STATE</code></td><td>Pause a model download when the network drops, and resume it later instead of failing.</td></tr>
+    <tr><td><code>WAKE_LOCK</code></td><td>Keep the CPU awake during a long model download or a long answer so the task is not cut off.</td></tr>
+    <tr><td><code>com.android.vending.BILLING</code></td><td>Offer and restore the one-time Pro purchase through Google Play.</td></tr>
+  </table>
+  <p>The app does <strong>not</strong> request storage, camera, microphone, location, contacts or notification permission. Documents are opened through the Android system file picker, which grants the app access to the single file you chose; no broad storage access is requested.</p>
+
+  <h3>6. Backups</h3>
+  <p>Automatic cloud backup and device-to-device transfer are <strong>disabled</strong> for this app, and every backup domain is explicitly excluded. Your library, chat threads, settings and keys are therefore not copied to Google Drive or to a new phone by the operating system.</p>
+
+  <h3>7. Your controls and deletion</h3>
+  <ul>
+    <li><strong>Delete a document:</strong> Library → long-press a document → Delete. Its file, extracted text, chunks and vectors are removed from the device.</li>
+    <li><strong>Delete a conversation:</strong> open the chat thread and delete it from the chat list.</li>
+    <li><strong>Remove credentials:</strong> Settings → Remote LLM → clear the URL / API key. Keys are stored with Android Keystore-backed encryption.</li>
+    <li><strong>Delete everything:</strong> uninstall the app, or use Android Settings → Apps → LocalKnowShelf → Storage → Clear data. This removes all documents, indexes, chats, settings and keys.</li>
+  </ul>
+  <p>Because we never receive your data, there is nothing for us to delete on a server and no data-export request to file. Your data is already entirely in your hands.</p>
+
+  <h3>8. Children</h3>
+  <p>LocalKnowShelf is a general-purpose productivity tool and is not directed to children under 13. We do not knowingly collect personal information from children — indeed, we do not collect personal information from anyone.</p>
+
+  <h3>9. AI output</h3>
+  <p>Answers are generated by a language model running on your device. They can be incomplete, outdated or wrong. Every answer is accompanied by citations to the passages it used, and you should verify important statements against those passages. LocalKnowShelf is not a substitute for professional legal, medical, financial or safety advice.</p>
+
+  <h3>10. Changes to this policy</h3>
+  <p>If a future version changes what leaves your device — for example if an online search feature or optional diagnostics are introduced — this page will be updated before that version ships, and the "last updated" date above will change. Material changes will also be noted in the app's release notes.</p>
+
+  <h3>11. Contact</h3>
+  <p>Questions about this policy or the app's data handling: <a href="mailto:wxujie666@gmail.com">wxujie666@gmail.com</a>. We aim to reply within 7 days.</p>
+</section>
+
+<!-- ============================== 中文 ============================== -->
+<section class="lang" id="zh" lang="zh-CN">
+  <h2>隐私政策</h2>
+  <p class="updated">最后更新：2026 年 12 月 16 日 · 适用于 Android 版 LocalKnowShelf（包名 <code>com.localknowshelf</code>）0.1.0 及之后版本。</p>
+
+  <div class="summary">
+    <p><strong>一句话：</strong>LocalKnowShelf 是本地优先的知识库。你的文档、抽取出的文字、向量、提问与回答都在你的设备上处理和保存。我们没有服务器，不收集、不出售、不共享你的数据。</p>
+    <p>数据离开设备只有三种情况，且都由你控制：下载 AI 模型、可选地连接你自己的大模型端点、通过 Google Play 购买 Pro。</p>
+  </div>
+
+  <h3>一、我们是谁</h3>
+  <p>LocalKnowShelf 由个人开发者 <strong>王旭杰</strong> 开发并发布。隐私相关问题请联系 <a href="mailto:wxujie666@gmail.com">wxujie666@gmail.com</a>。</p>
+  <p>本政策仅覆盖 Android 应用本身，不覆盖 Google Play、设备厂商服务，以及你主动连接的任何第三方服务。</p>
+
+  <h3>二、留在你设备上的数据</h3>
+  <p>下列内容全部保存在应用私有目录中。它们不会被上传给我们——因为并不存在一个"我们这边"的服务器：</p>
+  <ul>
+    <li><strong>你导入的文档</strong>——原文件，以及从中抽取的正文、章节与分块；</li>
+    <li><strong>向量与索引</strong>——由嵌入模型在设备上生成的向量；</li>
+    <li><strong>提问、回答与引用</strong>——对话记录及其引用的原文片段；</li>
+    <li><strong>设置</strong>——语言、检索偏好、可选的远程大模型配置；</li>
+    <li><strong>已下载的模型</strong>——端侧语言模型与嵌入模型文件。</li>
+  </ul>
+  <p>文档阅读、文字抽取、向量化、检索与回答生成，全部使用端侧模型在你的设备上完成。<strong>任何时刻都不会把文档内容或你的提问发送给我们。</strong></p>
+
+  <h3>三、数据离开设备的三种情况</h3>
+  <table>
+    <tr><th>场景</th><th>传输内容</th><th>发往何处</th><th>触发条件</th></tr>
+    <tr>
+      <td>下载 AI 模型</td>
+      <td>一次 HTTPS 模型文件请求，包含你的 IP 地址与常规 HTTP 头</td>
+      <td>Hugging Face（<code>huggingface.co</code>）</td>
+      <td>仅在你主动开始下载，或续传被中断的下载时</td>
+    </tr>
+    <tr>
+      <td>可选的远程大模型（BYOK，自带密钥）</td>
+      <td>你输入的问题，以及为该问题检索到的原文片段</td>
+      <td>你自己填写的端点——本机、局域网，或你选择云服务商</td>
+      <td>仅在你开启远程大模型并发送问题时；默认关闭</td>
+    </tr>
+    <tr>
+      <td>购买 Pro</td>
+      <td>购买请求、商品 ID、Google 账号的购买状态</td>
+      <td>Google Play 结算（Google）</td>
+      <td>仅在你打开 Pro 页、购买或恢复购买时</td>
+    </tr>
+  </table>
+
+  <p><strong>远程大模型是可选功能，默认关闭。</strong>开启后，应用会把你的问题与检索到的片段直接发送到你填写的端点。如果那是云服务，该服务的运营方会收到这些内容，并适用其自身的隐私政策。我们不中转、不记录、不保留这部分流量。你可以随时在设置中清除该配置，清除后所有此类请求立即停止。</p>
+  <p>应用只对本机回环地址和私有网段（如本机运行的 Ollama、LM Studio）允许 <code>http://</code>；公网主机必须使用 <code>https://</code>，因此 API Key 不会以明文发送到互联网。</p>
+  <p><strong>Google Play 结算。</strong>付款由 Google 处理，我们看不到你的姓名、银行卡或地址。应用只接收商品 ID、购买状态与购买凭据，并把凭据保存在本机，用于离线可用与下次联网时对账。Google 对支付数据的处理适用 <a href="https://policies.google.com/privacy">Google 隐私政策</a>。</p>
+  <p><strong>你点击的链接。</strong>打开隐私政策或许可证页面时，URL 会交给系统浏览器，之后适用该浏览器自身的隐私政策。</p>
+
+  <h3>四、我们不做的事</h3>
+  <ul>
+    <li>不要求注册、登录，不索取邮箱或手机号。</li>
+    <li>不集成任何统计、埋点、广告或归因 SDK。</li>
+    <li>不上传崩溃报告——应用没有任何崩溃上报集成。</li>
+    <li>不读取广告 ID、设备标识、位置、通讯录、日历、相册，也不申请麦克风权限。</li>
+    <li>不把文档、提问、回答或派生索引上传给我们。</li>
+    <li>本版本不进行联网搜索或网页抓取。（代码中有一个尚未发布的搜索模块，未接入任何界面，不会发起请求。）</li>
+  </ul>
+
+  <h3>五、Android 权限</h3>
+  <table>
+    <tr><th>权限</th><th>用途</th></tr>
+    <tr><td><code>INTERNET</code></td><td>下载模型文件；可选地访问你配置的大模型端点。</td></tr>
+    <tr><td><code>ACCESS_NETWORK_STATE</code></td><td>断网时暂停模型下载，恢复后继续，而不是直接失败。</td></tr>
+    <tr><td><code>WAKE_LOCK</code></td><td>长时间下载模型或生成长回答时保持 CPU 运行，避免任务被中断。</td></tr>
+    <tr><td><code>com.android.vending.BILLING</code></td><td>通过 Google Play 提供并恢复一次性 Pro 购买。</td></tr>
+  </table>
+  <p>应用<strong>不申请</strong>存储、相机、麦克风、位置、通讯录或通知权限。文档通过 Android 系统文件选择器打开，系统只授予你所选那一个文件的访问权，应用不申请宽泛的存储权限。</p>
+
+  <h3>六、备份</h3>
+  <p>本应用<strong>已关闭</strong>自动云备份与换机迁移，并对全部备份域做了显式排除。因此系统不会把你的书库、对话、设置或密钥复制到 Google Drive，也不会在你换手机时搬过去。</p>
+
+  <h3>七、你的控制与删除方式</h3>
+  <ul>
+    <li><strong>删除单篇文档：</strong>书库 → 长按文档 → 删除。其原文件、抽取文字、分块与向量一并从设备移除。</li>
+    <li><strong>删除对话：</strong>在对话列表中删除对应会话。</li>
+    <li><strong>移除凭据：</strong>设置 → 远程大模型 → 清除 URL / API Key。密钥由 Android Keystore 加密保存。</li>
+    <li><strong>删除全部数据：</strong>卸载应用，或进入系统设置 → 应用 → LocalKnowShelf → 存储 → 清除数据，即可删除全部文档、索引、对话、设置与密钥。</li>
+  </ul>
+  <p>由于我们从不接收你的数据，服务器上不存在需要删除的内容，也无需提交数据导出申请——数据本来就在你手里。</p>
+
+  <h3>八、儿童</h3>
+  <p>LocalKnowShelf 是通用效率工具，不面向 13 岁以下儿童。我们不会有意收集儿童的个人信息——事实上，我们不收集任何人的个人信息。</p>
+
+  <h3>九、AI 生成内容</h3>
+  <p>回答由运行在你设备上的语言模型生成，可能不完整、过时或有误。每条回答都附带所依据段落的引用，重要结论请回到原文核对。LocalKnowShelf 不能替代法律、医疗、财务或安全领域的专业意见。</p>
+
+  <h3>十、政策变更</h3>
+  <p>如果未来版本改变了"数据离开设备"的范围——例如加入联网搜索或可选诊断——本页会在该版本发布前更新，并修改上方的"最后更新"日期。重要变更也会写进应用的版本说明。</p>
+
+  <h3>十一、联系方式</h3>
+  <p>关于本政策或应用数据处理的任何问题，请联系 <a href="mailto:wxujie666@gmail.com">wxujie666@gmail.com</a>，我们会在 7 天内回复。</p>
+</section>
+
+</main>
+
+<footer>
+  LocalKnowShelf · com.localknowshelf · © 2026 Wang Xujie · <a href="index.html">Legal / 法律文档</a> · <a href="terms.html">Terms of Service / 服务协议</a> · <a href="licenses.html">Third-party licences / 第三方许可证</a>
+</footer>
+
+</body>
+</html>

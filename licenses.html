@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LocalKnowShelf — Third-party licences / 第三方许可证</title>
+<style>
+  :root { --navy:#091E32; --teal:#2FB6A8; --ink:#10161D; --body:#33404E; --muted:#6B7785; --line:#E2E7EC; --bg:#F7F9FB; --card:#fff; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--body); line-height:1.7; font-size:16px;
+         font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC","PingFang SC","Microsoft YaHei",Roboto,Arial,sans-serif;
+         -webkit-font-smoothing:antialiased; }
+  header.hero { background:var(--navy); color:#EAEFF4; padding:48px 24px 38px; }
+  .wrap { max-width:860px; margin:0 auto; }
+  .brand { display:flex; align-items:center; gap:14px; margin-bottom:22px; }
+  .brand img { width:48px; height:48px; border-radius:13px; }
+  .brand span { font-weight:650; font-size:16px; }
+  h1 { font-size:30px; margin:0 0 8px; letter-spacing:-.3px; }
+  .hero p { margin:0; color:#A9B9C8; font-size:14.5px; }
+  main { padding:36px 24px 64px; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:30px 32px; margin-bottom:24px; }
+  h2 { font-size:22px; color:var(--ink); margin:0 0 4px; }
+  .updated { color:var(--muted); font-size:13.5px; margin:0 0 22px; }
+  h3 { font-size:16.5px; color:var(--ink); margin:26px 0 8px; }
+  table { width:100%; border-collapse:collapse; font-size:14.5px; margin:8px 0 18px; }
+  th,td { text-align:left; padding:9px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { background:#F3F6F9; color:var(--ink); font-size:13.5px; font-weight:620; }
+  code { background:#F0F3F6; padding:1px 6px; border-radius:5px; font-size:13.5px;
+         font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+  a { color:#157F76; }
+  ul { margin:0 0 14px; padding-left:20px; }
+  li { margin:4px 0; }
+  .note { font-size:14px; color:var(--muted); }
+  footer { text-align:center; color:var(--muted); font-size:13.5px; padding:0 24px 44px; }
+  @media (max-width:600px){ header.hero{padding:38px 18px 30px;} h1{font-size:25px;} main{padding:24px 14px 48px;} section{padding:22px 18px;} table{font-size:13.5px;} th,td{padding:8px 9px;} }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><img src="icon.png" alt="LocalKnowShelf"><span>LocalKnowShelf</span></div>
+    <h1>Third-party licences<br>第三方许可证</h1>
+    <p>Open-source components and model terms shipped with LocalKnowShelf for Android.</p>
+  </div>
+</header>
+
+<main class="wrap">
+<section lang="en">
+  <h2>English</h2>
+  <p class="updated">App version 0.1.0 · list updated 14 December 2026</p>
+
+  <p>LocalKnowShelf itself is licensed under the <strong>Apache License 2.0</strong>. It is built with the open-source components below. Full licence texts are available at the links; where a component ships its own notice file, that notice applies.</p>
+
+  <h3>AndroidX, Kotlin and language runtime</h3>
+  <table>
+    <tr><th>Component</th><th>Version</th><th>Licence</th></tr>
+    <tr><td>Kotlin standard library, kotlinx-coroutines, kotlinx-serialization</td><td>2.2.10 / 1.13.0</td><td>Apache-2.0</td></tr>
+    <tr><td>AndroidX Core, AppCompat, Lifecycle, Activity, Navigation</td><td>1.19.1 / 1.8.0 / 2.11.1 / 1.13.0 / 2.10.2</td><td>Apache-2.0</td></tr>
+    <tr><td>Jetpack Compose (UI, Material 3, Material Icons Extended)</td><td>BOM 2026.12.00 / 1.7.8</td><td>Apache-2.0</td></tr>
+    <tr><td>Room (runtime, KTX)</td><td>2.8.5</td><td>Apache-2.0</td></tr>
+    <tr><td>WorkManager</td><td>2.12.0</td><td>Apache-2.0</td></tr>
+    <tr><td>AndroidX Security Crypto</td><td>1.1.0</td><td>Apache-2.0</td></tr>
+  </table>
+
+  <h3>Networking, storage and documents</h3>
+  <table>
+    <tr><th>Component</th><th>Version</th><th>Licence</th></tr>
+    <tr><td>OkHttp</td><td>5.5.1</td><td>Apache-2.0</td></tr>
+    <tr><td>Coil (image loading)</td><td>2.7.0</td><td>Apache-2.0</td></tr>
+    <tr><td>Apache PDFBox (Android port by Tom Roush)</td><td>2.0.27.0</td><td>Apache-2.0</td></tr>
+    <tr><td>Apache Commons Compress</td><td>1.28.0</td><td>Apache-2.0</td></tr>
+    <tr><td>jsoup (HTML parsing)</td><td>1.24.1</td><td>MIT</td></tr>
+    <tr><td>kXML2 (XML parsing)</td><td>2.3.0</td><td>BSD-style (kXML)</td></tr>
+    <tr><td>commonmark-java (Markdown)</td><td>0.26.0</td><td>BSD-2-Clause</td></tr>
+    <tr><td>compose-richtext</td><td>1.0.0-alpha05</td><td>Apache-2.0</td></tr>
+  </table>
+
+  <h3>On-device AI</h3>
+  <table>
+    <tr><th>Component</th><th>Version</th><th>Licence</th></tr>
+    <tr><td>LiteRT-LM (Google AI Edge)</td><td>0.20.1</td><td>Apache-2.0</td></tr>
+    <tr><td>Gemma 4 E2B it (on-device chat model, optional download)</td><td>—</td><td>Gemma Terms of Use</td></tr>
+    <tr><td>EmbeddingGemma 2 Text 270M (on-device embedding model, optional download)</td><td>—</td><td>Gemma Terms of Use</td></tr>
+  </table>
+  <p class="note">The models are not bundled in the APK. They are downloaded only when you choose to install them, and are used on your device under the Gemma Terms of Use. Model weights remain subject to those terms; this page does not grant any additional rights to them.</p>
+
+  <h3>Google Play services</h3>
+  <table>
+    <tr><th>Component</th><th>Version</th><th>Terms</th></tr>
+    <tr><td>Google Play Billing Library</td><td>9.1.0</td><td>Google Play SDK terms / Android SDK licence</td></tr>
+  </table>
+
+  <h3>Licence texts</h3>
+  <ul>
+    <li>Apache License 2.0 — <a href="https://www.apache.org/licenses/LICENSE-2.0">apache.org/licenses/LICENSE-2.0</a></li>
+    <li>MIT — <a href="https://opensource.org/license/mit">opensource.org/license/mit</a></li>
+    <li>BSD-2-Clause — <a href="https://opensource.org/license/bsd-2-clause">opensource.org/license/bsd-2-clause</a></li>
+    <li>Gemma Terms of Use — <a href="https://ai.google.dev/gemma/terms">ai.google.dev/gemma/terms</a></li>
+  </ul>
+  <p class="note">If you believe a component is listed incorrectly or missing, please write to <a href="mailto:wxujie666@gmail.com">wxujie666@gmail.com</a> and we will correct it in the next release.</p>
+</section>
+
+<section lang="zh-CN">
+  <h2>简体中文</h2>
+  <p class="updated">应用版本 0.1.0 · 清单更新于 2026 年 12 月 14 日</p>
+
+  <p>LocalKnowShelf 本体采用 <strong>Apache License 2.0</strong> 许可。应用使用了下列开源组件；完整许可文本见上方链接，组件自带 NOTICE 文件的，以该文件为准。</p>
+
+  <h3>AndroidX、Kotlin 与运行时</h3>
+  <p>Kotlin 标准库 / 协程 / 序列化（Apache-2.0）、AndroidX Core / AppCompat / Lifecycle / Activity / Navigation（Apache-2.0）、Jetpack Compose UI / Material 3 / Material Icons（Apache-2.0）、Room（Apache-2.0）、WorkManager（Apache-2.0）、AndroidX Security Crypto（Apache-2.0）。</p>
+
+  <h3>网络、存储与文档解析</h3>
+  <p>OkHttp（Apache-2.0）、Coil（Apache-2.0）、Apache PDFBox Android 版（Apache-2.0）、Apache Commons Compress（Apache-2.0）、jsoup（MIT）、kXML2（BSD 风格）、commonmark-java（BSD-2-Clause）、compose-richtext（Apache-2.0）。</p>
+
+  <h3>端侧 AI</h3>
+  <p>LiteRT-LM（Apache-2.0）、Gemma 4 E2B it 对话模型与 EmbeddingGemma 2 Text 270M 嵌入模型（Gemma Terms of Use）。</p>
+  <p class="note">模型不随安装包分发，只在你主动安装时下载，并依据 Gemma 使用条款在你的设备上运行。模型权重仍受该条款约束，本页不授予其额外权利。</p>
+
+  <h3>Google Play 服务</h3>
+  <p>Google Play Billing Library 9.1.0，适用 Google Play SDK 条款 / Android SDK 许可协议。</p>
+
+  <h3>许可文本</h3>
+  <p>Apache License 2.0、MIT、BSD-2-Clause 与 Gemma Terms of Use 的全文见上方英文区的链接。</p>
+  <p class="note">如发现组件遗漏或标注有误，请邮件 <a href="mailto:wxujie666@gmail.com">wxujie666@gmail.com</a>，我们会在下个版本更正。</p>
+</section>
+</main>
+
+<footer>
+  LocalKnowShelf · com.localknowshelf · © 2026 Wang Xujie · <a href="index.html">Legal / 法律文档</a> · <a href="privacy.html">Privacy Policy / 隐私政策</a> · <a href="terms.html">Terms of Service / 服务协议</a>
+</footer>
+</body>
+</html>
