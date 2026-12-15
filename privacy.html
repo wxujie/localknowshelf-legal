@@ -128,17 +128,18 @@
     <li><strong>Embeddings and indexes</strong> — vectors generated on-device by the embedding model;</li>
     <li><strong>Questions, answers and citations</strong> — your chat threads and the excerpts they reference;</li>
     <li><strong>Settings</strong> — language, search preferences, your optional remote-LLM configuration;</li>
-    <li><strong>Downloaded models</strong> — the on-device language model and embedding model files.</li>
+    <li><strong>Scanned photos (OCR, Pro)</strong> — a photo taken in the OCR viewfinder is kept temporarily in the app's private cache for recognition; the previous capture is deleted when you take the next one, and only the recognized text is saved to your library, not the photo;</li>
+    <li><strong>Downloaded models</strong> — the on-device language model, embedding model and OCR models (PP-OCRv6 and UVDoc) files.</li>
   </ul>
-  <p>Document reading, text extraction, embedding, retrieval and answer generation all run on your device using the on-device model. <strong>No document content or question is sent to us at any time.</strong></p>
+  <p>Document reading, text extraction, embedding, retrieval, answer generation and OCR (document border detection, unwarping and text recognition) all run on your device using the on-device models and local OpenCV / ONNX Runtime libraries. <strong>No document content, question, camera frame or scanned photo is sent to us at any time.</strong></p>
 
   <h3>3. When data leaves your device</h3>
   <table>
     <tr><th>Situation</th><th>What is transmitted</th><th>To whom</th><th>When</th></tr>
     <tr>
       <td>Downloading an AI model</td>
-      <td>An HTTPS request for a model file, including your IP address and standard HTTP headers</td>
-      <td>Hugging Face (<code>huggingface.co</code>)</td>
+      <td>An HTTPS request for a model file (chat, embedding or OCR model), including your IP address and standard HTTP headers</td>
+      <td>Hugging Face (<code>huggingface.co</code>) or the community mirror <code>hf-mirror.com</code>. The app tries the mirror first and falls back to the official site; both use HTTPS.</td>
       <td>Only when you start a model download, or resume an interrupted one</td>
     </tr>
     <tr>
@@ -165,7 +166,7 @@
     <li>No account, sign-in, e-mail address or phone number is required or requested.</li>
     <li>No analytics, telemetry, advertising or attribution SDK is included.</li>
     <li>No crash reports are uploaded — the app has no crash-reporting integration.</li>
-    <li>No advertising ID, device ID, location, contacts, calendar, photos or microphone access is requested or read.</li>
+    <li>No advertising ID, device ID, location, contacts, calendar or microphone access is requested or read. The app does not request storage or photo-library permission: you pick a single photo through the system picker, and camera frames are analyzed on-device only.</li>
     <li>No document, question, answer or derived index is ever uploaded to us.</li>
     <li>No web search or web page fetching is performed by this version. (The app contains an unreleased search module that is not connected to any user interface and makes no requests.)</li>
   </ul>
@@ -177,16 +178,18 @@
     <tr><td><code>ACCESS_NETWORK_STATE</code></td><td>Pause a model download when the network drops, and resume it later instead of failing.</td></tr>
     <tr><td><code>WAKE_LOCK</code></td><td>Keep the CPU awake during a long model download or a long answer so the task is not cut off.</td></tr>
     <tr><td><code>com.android.vending.BILLING</code></td><td>Offer and restore the one-time Pro purchase through Google Play.</td></tr>
+    <tr><td><code>CAMERA</code></td><td>Only when you start an OCR scan (Pro): live viewfinder, on-device document border detection and photo capture. Frames are processed on-device and never uploaded. The camera is optional (<code>android.hardware.camera.any</code>, <code>required=false</code>); you can import a photo instead.</td></tr>
   </table>
-  <p>The app does <strong>not</strong> request storage, camera, microphone, location, contacts or notification permission. Documents are opened through the Android system file picker, which grants the app access to the single file you chose; no broad storage access is requested.</p>
+  <p>The app does <strong>not</strong> request storage, microphone, location, contacts or notification permission. Documents are opened through the Android system file picker, which grants the app access to the single file you chose; no broad storage access is requested. For OCR you can also pick one image through the system photo picker, and the app receives only that image. <code>CAMERA</code> is requested at runtime the first time you open the OCR viewfinder; if you decline, the rest of the app keeps working and you can still import a photo.</p>
 
   <h3>6. Backups</h3>
-  <p>Automatic cloud backup and device-to-device transfer are <strong>disabled</strong> for this app, and every backup domain is explicitly excluded. Your library, chat threads, settings and keys are therefore not copied to Google Drive or to a new phone by the operating system.</p>
+  <p>Automatic cloud backup and device-to-device transfer are <strong>disabled</strong> for this app, and every backup domain is explicitly excluded. Your library, chat threads, settings and keys are therefore not copied to Google Drive or to a new phone by the operating system, and neither is the temporary OCR photo in the app cache.</p>
 
   <h3>7. Your controls and deletion</h3>
   <ul>
     <li><strong>Delete a document:</strong> Library → long-press a document → Delete. Its file, extracted text, chunks and vectors are removed from the device.</li>
     <li><strong>Delete a conversation:</strong> open the chat thread and delete it from the chat list.</li>
+    <li><strong>Delete OCR photos and results:</strong> a camera capture stays only in the app's private cache and is replaced on your next scan; Clear data or uninstall removes it immediately. Saved OCR results are ordinary library documents and are deleted like any other document. The original photo is not saved to your library.</li>
     <li><strong>Remove credentials:</strong> Settings → Remote LLM → clear the URL / API key. Keys are stored with Android Keystore-backed encryption.</li>
     <li><strong>Delete everything:</strong> uninstall the app, or use Android Settings → Apps → LocalKnowShelf → Storage → Clear data. This removes all documents, indexes, chats, settings and keys.</li>
   </ul>
@@ -196,7 +199,7 @@
   <p>LocalKnowShelf is a general-purpose productivity tool and is not directed to children under 13. We do not knowingly collect personal information from children — indeed, we do not collect personal information from anyone.</p>
 
   <h3>9. AI output</h3>
-  <p>Answers are generated by a language model running on your device. They can be incomplete, outdated or wrong. Every answer is accompanied by citations to the passages it used, and you should verify important statements against those passages. LocalKnowShelf is not a substitute for professional legal, medical, financial or safety advice.</p>
+  <p>Answers are generated by a language model running on your device. They can be incomplete, outdated or wrong. Every answer is accompanied by citations to the passages it used, and you should verify important statements against those passages. Text recognition (OCR) is done by an on-device model too and may misread characters, numbers or punctuation; check important figures, names and clauses against the original page before relying on them. LocalKnowShelf is not a substitute for professional legal, medical, financial or safety advice.</p>
 
   <h3>10. Changes to this policy</h3>
   <p>If a future version changes what leaves your device — for example if an online search feature or optional diagnostics are introduced — this page will be updated before that version ships, and the "last updated" date above will change. Material changes will also be noted in the app's release notes.</p>
@@ -226,17 +229,18 @@
     <li><strong>向量与索引</strong>——由嵌入模型在设备上生成的向量；</li>
     <li><strong>提问、回答与引用</strong>——对话记录及其引用的原文片段；</li>
     <li><strong>设置</strong>——语言、检索偏好、可选的远程大模型配置；</li>
-    <li><strong>已下载的模型</strong>——端侧语言模型与嵌入模型文件。</li>
+    <li><strong>扫描照片（OCR，Pro）</strong>——OCR 取景拍摄的照片只临时保存在应用私有缓存中用于识别，下次拍摄时删除上一张；保存到书库的只有识别出的文字，不是照片；</li>
+    <li><strong>已下载的模型</strong>——端侧语言模型、嵌入模型以及 OCR 模型（PP-OCRv6 与 UVDoc）文件。</li>
   </ul>
-  <p>文档阅读、文字抽取、向量化、检索与回答生成，全部使用端侧模型在你的设备上完成。<strong>任何时刻都不会把文档内容或你的提问发送给我们。</strong></p>
+  <p>文档阅读、文字抽取、向量化、检索、回答生成与 OCR（文档边框检测、展平与文字识别），全部使用端侧模型和本地的 OpenCV / ONNX Runtime 库在你的设备上完成。<strong>任何时刻都不会把文档内容、你的提问、相机画面或扫描照片发送给我们。</strong></p>
 
   <h3>三、数据离开设备的三种情况</h3>
   <table>
     <tr><th>场景</th><th>传输内容</th><th>发往何处</th><th>触发条件</th></tr>
     <tr>
       <td>下载 AI 模型</td>
-      <td>一次 HTTPS 模型文件请求，包含你的 IP 地址与常规 HTTP 头</td>
-      <td>Hugging Face（<code>huggingface.co</code>）</td>
+      <td>一次 HTTPS 模型文件请求（对话、嵌入或 OCR 模型），包含你的 IP 地址与常规 HTTP 头</td>
+      <td>Hugging Face（<code>huggingface.co</code>）或其社区镜像 <code>hf-mirror.com</code>。应用先尝试镜像，失败后回退官方站点；两者均使用 HTTPS。</td>
       <td>仅在你主动开始下载，或续传被中断的下载时</td>
     </tr>
     <tr>
@@ -263,7 +267,7 @@
     <li>不要求注册、登录，不索取邮箱或手机号。</li>
     <li>不集成任何统计、埋点、广告或归因 SDK。</li>
     <li>不上传崩溃报告——应用没有任何崩溃上报集成。</li>
-    <li>不读取广告 ID、设备标识、位置、通讯录、日历、相册，也不申请麦克风权限。</li>
+    <li>不读取广告 ID、设备标识、位置、通讯录、日历，也不申请麦克风权限。应用不申请存储或相册权限：选图通过系统选择器，仅访问你所选的那一张；相机画面只在设备上分析。</li>
     <li>不把文档、提问、回答或派生索引上传给我们。</li>
     <li>本版本不进行联网搜索或网页抓取。（代码中有一个尚未发布的搜索模块，未接入任何界面，不会发起请求。）</li>
   </ul>
@@ -275,16 +279,18 @@
     <tr><td><code>ACCESS_NETWORK_STATE</code></td><td>断网时暂停模型下载，恢复后继续，而不是直接失败。</td></tr>
     <tr><td><code>WAKE_LOCK</code></td><td>长时间下载模型或生成长回答时保持 CPU 运行，避免任务被中断。</td></tr>
     <tr><td><code>com.android.vending.BILLING</code></td><td>通过 Google Play 提供并恢复一次性 Pro 购买。</td></tr>
+    <tr><td><code>CAMERA</code></td><td>仅在你开始 OCR 扫描（Pro）时使用：实时取景、端侧文档边框检测与拍照。相机画面只在设备上处理，绝不上传。相机为可选硬件（<code>android.hardware.camera.any</code>，<code>required=false</code>），你也可以改为导入图片。</td></tr>
   </table>
-  <p>应用<strong>不申请</strong>存储、相机、麦克风、位置、通讯录或通知权限。文档通过 Android 系统文件选择器打开，系统只授予你所选那一个文件的访问权，应用不申请宽泛的存储权限。</p>
+  <p>应用<strong>不申请</strong>存储、麦克风、位置、通讯录或通知权限。文档通过 Android 系统文件选择器打开，系统只授予你所选那一个文件的访问权，应用不申请宽泛的存储权限。OCR 选图通过系统图片选择器，应用只接收你所选的那一张图片。<code>CAMERA</code> 会在你首次打开 OCR 取景时于运行时申请；拒绝后应用其他功能照常可用，仍可选择图片识别。</p>
 
   <h3>六、备份</h3>
-  <p>本应用<strong>已关闭</strong>自动云备份与换机迁移，并对全部备份域做了显式排除。因此系统不会把你的书库、对话、设置或密钥复制到 Google Drive，也不会在你换手机时搬过去。</p>
+  <p>本应用<strong>已关闭</strong>自动云备份与换机迁移，并对全部备份域做了显式排除。因此系统不会把你的书库、对话、设置或密钥复制到 Google Drive，也不会在你换手机时搬过去；应用缓存中的 OCR 临时照片同样不会被备份。</p>
 
   <h3>七、你的控制与删除方式</h3>
   <ul>
     <li><strong>删除单篇文档：</strong>书库 → 长按文档 → 删除。其原文件、抽取文字、分块与向量一并从设备移除。</li>
     <li><strong>删除对话：</strong>在对话列表中删除对应会话。</li>
+    <li><strong>删除 OCR 照片与结果：</strong>拍照得到的照片只留在应用私有缓存，下次扫描会覆盖；清除数据或卸载会立即删除。保存的 OCR 结果就是普通书库文档，与其他文档一样删除。原始照片不会保存到书库。</li>
     <li><strong>移除凭据：</strong>设置 → 远程大模型 → 清除 URL / API Key。密钥由 Android Keystore 加密保存。</li>
     <li><strong>删除全部数据：</strong>卸载应用，或进入系统设置 → 应用 → LocalKnowShelf → 存储 → 清除数据，即可删除全部文档、索引、对话、设置与密钥。</li>
   </ul>
@@ -294,7 +300,7 @@
   <p>LocalKnowShelf 是通用效率工具，不面向 13 岁以下儿童。我们不会有意收集儿童的个人信息——事实上，我们不收集任何人的个人信息。</p>
 
   <h3>九、AI 生成内容</h3>
-  <p>回答由运行在你设备上的语言模型生成，可能不完整、过时或有误。每条回答都附带所依据段落的引用，重要结论请回到原文核对。LocalKnowShelf 不能替代法律、医疗、财务或安全领域的专业意见。</p>
+  <p>回答由运行在你设备上的语言模型生成，可能不完整、过时或有误。每条回答都附带所依据段落的引用，重要结论请回到原文核对。文字识别（OCR）同样由端侧模型完成，可能看错字符、数字或标点；重要数字、名称与条款请对照原始页面核对后再采用。LocalKnowShelf 不能替代法律、医疗、财务或安全领域的专业意见。</p>
 
   <h3>十、政策变更</h3>
   <p>如果未来版本改变了"数据离开设备"的范围——例如加入联网搜索或可选诊断——本页会在该版本发布前更新，并修改上方的"最后更新"日期。重要变更也会写进应用的版本说明。</p>
