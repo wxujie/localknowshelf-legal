@@ -114,7 +114,7 @@
 
   <div class="summary">
     <p><strong>In one sentence:</strong> LocalKnowShelf is a local-first knowledge library. Your documents, extracted text, embeddings, questions and answers are processed and stored on your device. We do not operate a server and we do not collect, sell or share your data.</p>
-    <p>There are exactly three situations in which data leaves your device, and you control all three: downloading an AI model, optionally connecting your own LLM endpoint, and buying Pro through Google Play.</p>
+    <p>The app itself sends data off your device in only three situations, and you control all three: downloading an AI model, optionally connecting your own LLM endpoint, and buying Pro through Google Play. Manual exports (see section 6) are written to the location you choose in the system file picker; if you choose a cloud storage provider there, that copy goes to it at your direction.</p>
   </div>
 
   <h3>1. Who we are</h3>
@@ -185,8 +185,9 @@
   </table>
   <p>The app does <strong>not</strong> request storage, microphone, location, contacts or notification permission. Documents are opened through the Android system file picker, which grants the app access to the single file you chose; no broad storage access is requested. For OCR you can also pick one image through the system photo picker, and the app receives only that image. <code>CAMERA</code> is requested at runtime the first time you open the OCR viewfinder; if you decline, the rest of the app keeps working and you can still import a photo.</p>
 
-  <h3>6. Backups</h3>
+  <h3>6. Backups and manual exports</h3>
   <p>Automatic cloud backup and device-to-device transfer are <strong>disabled</strong> for this app, and every backup domain is explicitly excluded. Your library, chat threads, settings and keys are therefore not copied to Google Drive or to a new phone by the operating system, and neither is the temporary OCR photo in the app cache.</p>
+  <p>Manual export works differently. On the free tier you can export conversations as text, a library index as CSV and a document's extracted text as Markdown. With Pro you can also create a full backup ZIP containing your original files, extracted text (including OCR results), cached OCR page text, conversations and metadata. The app writes the file to the location you choose in the Android system file picker. That file is not sent to us and is no longer inside the app's private storage, so you decide where it goes and are responsible for keeping it safe. Removing the app or clearing its data does not delete copies you have exported.</p>
 
   <h3>7. Your controls and deletion</h3>
   <ul>
@@ -218,7 +219,7 @@
 
   <div class="summary">
     <p><strong>一句话：</strong>LocalKnowShelf 是本地优先的知识库。你的文档、抽取出的文字、向量、提问与回答都在你的设备上处理和保存。我们没有服务器，不收集、不出售、不共享你的数据。</p>
-    <p>数据离开设备只有三种情况，且都由你控制：下载 AI 模型、可选地连接你自己的大模型端点、通过 Google Play 购买 Pro。</p>
+    <p>应用自身只会在三种情况下把数据发离设备，且都由你控制：下载 AI 模型、可选地连接你自己的大模型端点、通过 Google Play 购买 Pro。手动导出（见第六节）会写到你在系统文件选择器中选定的位置；如果你在那里选择云存储，该副本会按你的指示保存到该处。</p>
   </div>
 
   <h3>一、我们是谁</h3>
@@ -289,8 +290,9 @@
   </table>
   <p>应用<strong>不申请</strong>存储、麦克风、位置、通讯录或通知权限。文档通过 Android 系统文件选择器打开，系统只授予你所选那一个文件的访问权，应用不申请宽泛的存储权限。OCR 选图通过系统图片选择器，应用只接收你所选的那一张图片。<code>CAMERA</code> 会在你首次打开 OCR 取景时于运行时申请；拒绝后应用其他功能照常可用，仍可选择图片识别。</p>
 
-  <h3>六、备份</h3>
+  <h3>六、备份与手动导出</h3>
   <p>本应用<strong>已关闭</strong>自动云备份与换机迁移，并对全部备份域做了显式排除。因此系统不会把你的书库、对话、设置或密钥复制到 Google Drive，也不会在你换手机时搬过去；应用缓存中的 OCR 临时照片同样不会被备份。</p>
+  <p>手动导出是另一回事。免费版可导出会话文本、书库清单 CSV 与单篇文档的解析文本（Markdown）；Pro 还可生成完整备份 ZIP，其中包含原始文档、解析文本（含 OCR 识别结果）、缓存的 OCR 页文本、会话与元数据。应用会把文件写到你在 Android 系统文件选择器中选定的位置；文件不会发送给我们，也不再位于应用的私有目录中，存放位置与保管由你负责。卸载应用或清除数据不会删除你已经导出的副本。</p>
 
   <h3>七、你的控制与删除方式</h3>
   <ul>
