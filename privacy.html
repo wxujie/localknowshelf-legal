@@ -110,7 +110,7 @@
 <!-- ============================== ENGLISH ============================== -->
 <section class="lang" id="en" lang="en">
   <h2>Privacy Policy</h2>
-  <p class="updated">Last updated: 16 December 2026 · Applies to LocalKnowShelf for Android (package <code>com.localknowshelf</code>), version 0.1.0 and later.</p>
+  <p class="updated">Last updated: 25 December 2026 · Applies to LocalKnowShelf for Android (package <code>com.localknowshelf</code>), version 0.1.0 and later.</p>
 
   <div class="summary">
     <p><strong>In one sentence:</strong> LocalKnowShelf is a local-first knowledge library. Your documents, extracted text, embeddings, questions and answers are processed and stored on your device. We do not operate a server and we do not collect, sell or share your data.</p>
@@ -138,7 +138,7 @@
     <tr><th>Situation</th><th>What is transmitted</th><th>To whom</th><th>When</th></tr>
     <tr>
       <td>Downloading an AI model</td>
-      <td>An HTTPS request for a model file (chat, embedding or OCR model), including your IP address and standard HTTP headers</td>
+      <td>An HTTPS request for model version metadata and the model file (chat, embedding or OCR model), including your IP address and standard HTTP headers</td>
       <td>Hugging Face (<code>huggingface.co</code>) or the community mirror <code>hf-mirror.com</code>. The app tries the mirror first and falls back to the official site; both use HTTPS.</td>
       <td>Only when you start a model download, or resume an interrupted one</td>
     </tr>
@@ -188,6 +188,7 @@
   <h3>6. Backups and manual exports</h3>
   <p>Automatic cloud backup and device-to-device transfer are <strong>disabled</strong> for this app, and every backup domain is explicitly excluded. Your library, chat threads, settings and keys are therefore not copied to Google Drive or to a new phone by the operating system, and neither is the temporary OCR photo in the app cache.</p>
   <p>Manual export works differently. On the free tier you can export conversations as text, a library index as CSV and a document's extracted text as Markdown. With Pro you can also create a full backup ZIP containing your original files, extracted text (including OCR results), cached OCR page text, conversations and metadata. The app writes the file to the location you choose in the Android system file picker. That file is not sent to us and is no longer inside the app's private storage, so you decide where it goes and are responsible for keeping it safe. Removing the app or clearing its data does not delete copies you have exported.</p>
+  <p>With Pro you can also restore a full backup ZIP. You choose the archive in the Android system file picker; the app reads it locally and merges its documents, collections, conversations and cached OCR page text back into your library, skipping items that already exist. Nothing about the restore is sent to us — the archive is only read from the location you selected. Restoring does not delete the original backup file unless you remove it yourself.</p>
 
   <h3>7. Your controls and deletion</h3>
   <ul>
@@ -215,7 +216,7 @@
 <!-- ============================== 中文 ============================== -->
 <section class="lang" id="zh" lang="zh-CN">
   <h2>隐私政策</h2>
-  <p class="updated">最后更新：2026 年 12 月 16 日 · 适用于 Android 版 LocalKnowShelf（包名 <code>com.localknowshelf</code>）0.1.0 及之后版本。</p>
+  <p class="updated">最后更新：2026 年 12 月 25 日 · 适用于 Android 版 LocalKnowShelf（包名 <code>com.localknowshelf</code>）0.1.0 及之后版本。</p>
 
   <div class="summary">
     <p><strong>一句话：</strong>LocalKnowShelf 是本地优先的知识库。你的文档、抽取出的文字、向量、提问与回答都在你的设备上处理和保存。我们没有服务器，不收集、不出售、不共享你的数据。</p>
@@ -243,7 +244,7 @@
     <tr><th>场景</th><th>传输内容</th><th>发往何处</th><th>触发条件</th></tr>
     <tr>
       <td>下载 AI 模型</td>
-      <td>一次 HTTPS 模型文件请求（对话、嵌入或 OCR 模型），包含你的 IP 地址与常规 HTTP 头</td>
+      <td>一次获取模型版本元数据与模型文件的 HTTPS 请求（对话、嵌入或 OCR 模型），包含你的 IP 地址与常规 HTTP 头</td>
       <td>Hugging Face（<code>huggingface.co</code>）或其社区镜像 <code>hf-mirror.com</code>。应用先尝试镜像，失败后回退官方站点；两者均使用 HTTPS。</td>
       <td>仅在你主动开始下载，或续传被中断的下载时</td>
     </tr>
@@ -293,6 +294,7 @@
   <h3>六、备份与手动导出</h3>
   <p>本应用<strong>已关闭</strong>自动云备份与换机迁移，并对全部备份域做了显式排除。因此系统不会把你的书库、对话、设置或密钥复制到 Google Drive，也不会在你换手机时搬过去；应用缓存中的 OCR 临时照片同样不会被备份。</p>
   <p>手动导出是另一回事。免费版可导出会话文本、书库清单 CSV 与单篇文档的解析文本（Markdown）；Pro 还可生成完整备份 ZIP，其中包含原始文档、解析文本（含 OCR 识别结果）、缓存的 OCR 页文本、会话与元数据。应用会把文件写到你在 Android 系统文件选择器中选定的位置；文件不会发送给我们，也不再位于应用的私有目录中，存放位置与保管由你负责。卸载应用或清除数据不会删除你已经导出的副本。</p>
+  <p>Pro 还可还原完整备份 ZIP：你在 Android 系统文件选择器中选择备份包后，应用在本机读取它，并将其中的文档、资料集、会话与缓存的 OCR 页文本合并回书库，跳过已有条目。还原过程不会向我们发送任何内容——备份包仅从你选定的位置读取。除非你自行删除，否则还原不会删除原备份文件。</p>
 
   <h3>七、你的控制与删除方式</h3>
   <ul>
