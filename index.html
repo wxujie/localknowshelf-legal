@@ -3,98 +3,361 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LocalKnowShelf — Legal</title>
-<meta name="description" content="Privacy Policy and Terms of Service for LocalKnowShelf, the local-first document library and on-device AI assistant for Android.">
-<style>
-  :root {
-    --navy: #091E32;
-    --teal: #2FB6A8;
-    --amber: #E8A33D;
-    --ink: #10161D;
-    --body: #33404E;
-    --muted: #6B7785;
-    --line: #E2E7EC;
-    --bg: #F7F9FB;
-    --card: #FFFFFF;
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC", "PingFang SC",
-                 "Hiragino Sans GB", "Microsoft YaHei", Roboto, Arial, sans-serif;
-    color: var(--body);
-    background: var(--bg);
-    line-height: 1.7;
-    font-size: 16px;
-    -webkit-font-smoothing: antialiased;
-  }
-  header {
-    background:
-      radial-gradient(900px 320px at 85% -20%, rgba(47,182,168,.22), transparent 70%),
-      var(--navy);
-    color: #EAEFF4;
-    padding: 56px 24px 48px;
-  }
-  .wrap { max-width: 820px; margin: 0 auto; }
-  .brand { display: flex; align-items: center; gap: 14px; margin-bottom: 22px; }
-  .brand img { width: 48px; height: 48px; border-radius: 13px; }
-  .brand span { font-weight: 650; letter-spacing: .2px; font-size: 17px; }
-  h1 { font-size: clamp(28px, 4vw, 38px); margin: 0 0 10px; letter-spacing: -.4px; font-weight: 680; line-height: 1.25; }
-  .sub { color: #A9B9C8; margin: 0; font-size: 15px; }
-  main { padding: 36px 24px 72px; }
-  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
-  a.card {
-    display: block; background: var(--card); border: 1px solid var(--line);
-    border-radius: 16px; padding: 26px; text-decoration: none; color: var(--ink);
-    box-shadow: 0 12px 40px rgba(16,24,40,.06);
-    transition: transform .15s ease, box-shadow .15s ease;
-  }
-  a.card:hover { transform: translateY(-2px); box-shadow: 0 16px 44px rgba(16,24,40,.1); }
-  .card h2 { margin: 0 0 6px; font-size: 19px; }
-  .card p { margin: 0; color: var(--muted); font-size: 14.5px; }
-  .card .arrow { margin-top: 16px; color: #157F76; font-weight: 600; font-size: 14px; }
-  .card.wide { grid-column: 1 / -1; }
-  footer { text-align: center; color: var(--muted); font-size: 13px; padding: 0 24px 40px; }
-  footer a { color: #157F76; }
-  @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
-</style>
+<title>LocalKnowShelf — Offline AI Document Chat for Android</title>
+<meta name="description" content="Chat privately with your PDF, EPUB and notes on Android. On-device AI, answers with cited sources, OCR for scanned PDFs, no account or cloud upload.">
+<meta name="author" content="Wang Xujie">
+<link rel="canonical" href="https://wxujie.github.io/localknowshelf-legal/">
+<link rel="alternate" hreflang="en" href="https://wxujie.github.io/localknowshelf-legal/">
+<link rel="alternate" hreflang="zh-CN" href="https://wxujie.github.io/localknowshelf-legal/zh/">
+<link rel="alternate" hreflang="x-default" href="https://wxujie.github.io/localknowshelf-legal/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#091E32">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LocalKnowShelf">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:title" content="LocalKnowShelf — Offline AI Document Chat for Android">
+<meta property="og:description" content="Ask your PDF, EPUB, DOCX and notes questions on your phone. Cited answers, on-device OCR and no cloud upload.">
+<meta property="og:url" content="https://wxujie.github.io/localknowshelf-legal/">
+<meta property="og:image" content="https://wxujie.github.io/localknowshelf-legal/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LocalKnowShelf — offline AI document chat for Android">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="LocalKnowShelf — Offline AI Document Chat for Android">
+<meta name="twitter:description" content="Ask your PDF, EPUB, DOCX and notes questions on your phone. Cited answers, on-device OCR and no cloud upload.">
+<meta name="twitter:image" content="https://wxujie.github.io/localknowshelf-legal/assets/og-image.png">
 </head>
 <body>
-<header>
+<header class="hero">
   <div class="wrap">
-    <div class="brand">
-      <img src="icon.png" alt="LocalKnowShelf icon">
-      <span>LocalKnowShelf</span>
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="./"><img src="icon.png" alt="" width="38" height="38">LocalKnowShelf</a>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#screenshots">Screenshots</a></li>
+        <li><a href="#pricing">Free &amp; Pro</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a class="lang" href="zh/" lang="zh-CN" hreflang="zh-CN">中文</a></li>
+      </ul>
+    </nav>
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Android · On-device AI</p>
+        <h1>Offline AI document chat for Android</h1>
+        <p class="lede">Ask your PDF, EPUB, DOCX and notes questions — and get answers with citations that jump to the exact passage. LocalKnowShelf runs parsing, search and AI on your phone. No account, no upload.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.localknowshelf">Get it on Google Play</a>
+          <a class="btn btn-ghost" href="#features">See how it works</a>
+        </div>
+        <ul class="trust">
+          <li>No account</li>
+          <li>No cloud upload</li>
+          <li>No ads or analytics SDK</li>
+        </ul>
+      </div>
+      <div class="hero-shot">
+        <img src="assets/chat-en.webp" width="540" height="1038" fetchpriority="high" decoding="async" alt="LocalKnowShelf Ask screen showing a question about a team handbook and an answer with numbered citations S1 and S2">
+      </div>
     </div>
-    <h1>Legal</h1>
-    <p class="sub">Privacy and terms for the LocalKnowShelf Android app.<br>LocalKnowShelf Android 应用的隐私政策与服务协议。</p>
   </div>
 </header>
-
 <main>
-  <div class="wrap">
-    <div class="grid">
-      <a class="card" href="privacy.html">
-        <h2>Privacy Policy / 隐私政策</h2>
-        <p>What stays on your device, when data leaves it, and the choices you have.</p>
-        <div class="arrow">Read the policy →</div>
-      </a>
-      <a class="card" href="terms.html">
-        <h2>Terms of Service / 服务协议</h2>
-        <p>The rules for using LocalKnowShelf, including AI answers, Pro purchase and liability.</p>
-        <div class="arrow">Read the terms →</div>
-      </a>
-      <a class="card wide" href="licenses.html">
-        <h2>Third-party licences / 第三方许可证</h2>
-        <p>Open-source components and model licences used by the app.</p>
-        <div class="arrow">View licences →</div>
-      </a>
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Why local first</p>
+        <h2>A private research library that fits in your pocket</h2>
+        <p>Most “chat with your documents” apps upload your files to a server. LocalKnowShelf does the opposite: parsing, indexing, retrieval and answer generation all run on your phone with a compact language model.</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">Answers with sources</span>
+          <h3>Cited to the exact passage</h3>
+          <p>Every answer carries numbered citations. Tap one to jump straight to the highlighted paragraph in the original PDF, EPUB or note. If the library has no answer, the app says so instead of inventing one.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Hybrid retrieval</span>
+          <h3>Search the whole library instantly</h3>
+          <p>Keyword matching and on-device embeddings work together, so exact terms and paraphrases both match. Section-aware chunking keeps headings with their text, and two-column PDFs are re-ordered so extracted text reads correctly.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Pro · OCR</span>
+          <h3>Scan paper documents with your camera</h3>
+          <p>Point the camera at a page: live border detection, auto capture, manual corner adjustment, then UVDoc flattening and PP-OCRv6 recognition on-device. The result becomes a searchable library document, and scanned PDFs are OCR’d page by page too.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Reader</span>
+          <h3>A clean reader built for long documents</h3>
+          <p>Read PDF pages, EPUB chapters and rendered Markdown with tables and code blocks intact. Adjust the theme and text size, and keep separate conversations scoped to one document or the whole library.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Formats</span>
+          <h3>PDF, EPUB, DOCX, Markdown and TXT</h3>
+          <p>Import the files you already have. Originals stay in the app’s private storage; deleting a document removes its text, chunks and vectors together. The interface is available in 10 languages.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Privacy by design</span>
+          <h3>Yours alone, by default</h3>
+          <p>No account, no sign-in, no ads and no analytics SDK. Android cloud backup and device transfer are disabled, so the system does not copy your library to Google Drive or a new phone. An optional bring-your-own-model endpoint is off unless you enable it.</p>
+        </article>
+      </div>
     </div>
-  </div>
-</main>
+  </section>
 
+  <section class="alt" id="how-it-works">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">How it works</p>
+        <h2>From file to cited answer in three steps</h2>
+        <p>No server round-trip and no sign-up. The first model download is the only time the app needs the network.</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">Step 1</span>
+          <h3>Import and parse on the phone</h3>
+          <p>Choose a file or scan a page. The app extracts structured text — sections, tables, reading order — and keeps OCR results cached per page for scanned PDFs.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Step 2</span>
+          <h3>Build a local index</h3>
+          <p>Text is chunked by section, embedded with a ~160 MB on-device embedding model and combined with full-text search for hybrid retrieval.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Step 3</span>
+          <h3>Ask across documents</h3>
+          <p>A compact on-device chat model answers from the retrieved excerpts and cites each source. You download the chat model only when you choose to — around 2.4 GB over Wi-Fi is recommended.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="screenshots">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Screenshots</p>
+        <h2>See LocalKnowShelf on Android</h2>
+        <p>Library, cited chat and on-device OCR scanning — captured from the released app.</p>
+      </div>
+      <div class="shots">
+        <figure>
+          <img src="assets/library-en.webp" width="540" height="1038" loading="lazy" decoding="async" alt="LocalKnowShelf library screen listing imported documents with status badges and a search bar">
+          <figcaption><strong>Your private library</strong>Imported documents stay on the phone, with instant full-text and semantic search.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/chat-en.webp" width="540" height="1038" loading="lazy" decoding="async" alt="LocalKnowShelf chat screen with a question answered by numbered citations linking to source passages">
+          <figcaption><strong>Answers with citations</strong>Tap a citation to open the highlighted passage in the original document.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/ocr-en.webp" width="540" height="1080" loading="lazy" decoding="async" alt="LocalKnowShelf OCR scanner screen with a live camera preview and detected document border">
+          <figcaption><strong>Scan paper documents</strong>Live border detection, auto capture and on-device OCR turn pages into searchable text.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="pricing">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Free &amp; Pro</p>
+        <h2>Reading and single-document Q&amp;A stay free</h2>
+        <p>Pro is a one-time purchase with no subscription. The current local price is shown on Google Play.</p>
+      </div>
+      <div class="plans">
+        <article class="plan">
+          <h3>Free</h3>
+          <p class="price">No account needed · Free forever</p>
+          <ul>
+            <li>Up to 20 documents in your library</li>
+            <li>Reading, citations and unlimited single-document questions</li>
+            <li>Keyword search across the whole library</li>
+            <li>Semantic search over your 5 most recent documents</li>
+            <li>3 cross-document questions per day</li>
+            <li>Basic exports: chats, library CSV index and single-document text</li>
+          </ul>
+        </article>
+        <article class="plan pro">
+          <h3>Pro</h3>
+          <p class="price">One-time purchase · No subscription</p>
+          <ul>
+            <li>Unlimited documents</li>
+            <li>Semantic search across the entire library</li>
+            <li>Unlimited cross-document questions</li>
+            <li>OCR document scanning with the camera</li>
+            <li>Full backup: one ZIP with originals, extracted text, conversations and OCR pages</li>
+            <li>One-tap restore in the app — merges, skips duplicates and rebuilds the index</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2>Offline AI document chat — common questions</h2>
+        <p>What LocalKnowShelf does, what it needs and where your data stays.</p>
+      </div>
+      <div class="faq-grid">
+        <article class="faq-item">
+          <h3>Is LocalKnowShelf really offline?</h3>
+          <p>Yes. Parsing, indexing, retrieval and answer generation all run on your phone. The app needs the network only to download optional models (the chat, embedding and OCR models) when you choose to install them. An optional bring-your-own-model endpoint is off by default; if you enable it, only your question and the retrieved excerpts are sent to the endpoint you configured.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Which file formats can I import?</h3>
+          <p>PDF, EPUB, DOCX, Markdown and plain text, plus photos or camera scans. Scanned PDFs and paper pages are OCR’d on-device with PP-OCRv6, and the OCR models are free optional downloads of a few megabytes.</p>
+        </article>
+        <article class="faq-item">
+          <h3>What phone do I need?</h3>
+          <p>Android 9 or later. 6 GB of RAM or more gives the best experience; on 4 GB devices reading, search and browsing work, but answer generation may be slow. The chat model is a ~2.4 GB download — Wi-Fi is recommended — while the embedding model is about 160 MB.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Can it read scanned paper documents and scanned PDFs?</h3>
+          <p>Yes. With Pro, point the camera at a page: the viewfinder detects the page border, captures automatically and lets you adjust the corners. UVDoc flattens the page and PP-OCRv6 extracts the text on-device. Imported scanned PDFs are recognized page by page in batches, and progress can be resumed later.</p>
+        </article>
+        <article class="faq-item">
+          <h3>How do backup and restore work?</h3>
+          <p>Pro can export a single ZIP containing your original files, extracted text, conversations and cached OCR pages. The same screen restores that ZIP inside the app: existing items are kept, duplicates are skipped and restored documents are re-indexed. Basic exports remain free. You can also clear all app data at any time, and uninstalling removes everything.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Can the answers be wrong?</h3>
+          <p>Answers are generated by an on-device model and can be incomplete or inaccurate. Every answer cites its sources so you can check the original passage; verify anything important. LocalKnowShelf is not a substitute for professional legal, medical, financial or safety advice, and it is not affiliated with Google or any model provider.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+      <h2>Ask your documents, keep them private</h2>
+      <p>Download LocalKnowShelf on Android and start with a 20-document free library. No account, no upload.</p>
+      <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.localknowshelf">Get it on Google Play</a>
+    </div>
+  </section>
+</main>
 <footer>
-  LocalKnowShelf · com.localknowshelf · © 2026 Wang Xujie · <a href="mailto:wxujie666@gmail.com">wxujie666@gmail.com</a>
+  <div class="wrap">
+    <nav aria-label="Legal and language">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="licenses.html">Third-party licences</a>
+      <a href="zh/" lang="zh-CN">中文页面</a>
+      <a href="mailto:wxujie666@gmail.com">Contact</a>
+    </nav>
+    <p>LocalKnowShelf · com.localknowshelf · © 2026 Wang Xujie</p>
+  </div>
 </footer>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://wxujie.github.io/localknowshelf-legal/#website",
+      "url": "https://wxujie.github.io/localknowshelf-legal/",
+      "name": "LocalKnowShelf",
+      "description": "Offline AI document chat for Android: private on-device answers with citations.",
+      "inLanguage": ["en", "zh-CN"],
+      "publisher": {"@id": "https://wxujie.github.io/localknowshelf-legal/#publisher"}
+    },
+    {
+      "@type": "Person",
+      "@id": "https://wxujie.github.io/localknowshelf-legal/#publisher",
+      "name": "Wang Xujie",
+      "email": "wxujie666@gmail.com"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://wxujie.github.io/localknowshelf-legal/#app",
+      "name": "LocalKnowShelf",
+      "applicationCategory": "ProductivityApplication",
+      "applicationSubCategory": "Document management and AI chat",
+      "operatingSystem": "Android 9 or later",
+      "url": "https://play.google.com/store/apps/details?id=com.localknowshelf",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.localknowshelf",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.localknowshelf",
+      "description": "Private offline AI document chat for Android. Import PDF, EPUB, DOCX, Markdown and text files, ask questions and get answers with citations that jump to the source passage. OCR for scanned pages, on-device models, no account and no cloud upload.",
+      "inLanguage": ["en", "zh-CN", "ja", "ko", "de", "es", "fr", "it", "pt", "hi"],
+      "featureList": [
+        "On-device AI document chat with cited answers",
+        "Hybrid keyword and semantic search",
+        "OCR for scanned PDFs and camera page scanning",
+        "Reader for PDF, EPUB, DOCX and Markdown",
+        "One-time Pro purchase: unlimited documents, OCR, full ZIP backup and one-tap restore",
+        "No account, no ads, no analytics SDK"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "LocalKnowShelf Free",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "Free tier: up to 20 documents, unlimited single-document questions and keyword search. Pro is a one-time purchase with OCR, full ZIP backup and in-app restore; the local price is shown on Google Play."
+        }
+      ],
+      "publisher": {"@id": "https://wxujie.github.io/localknowshelf-legal/#publisher"}
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://wxujie.github.io/localknowshelf-legal/#faq",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is LocalKnowShelf really offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Parsing, indexing, retrieval and answer generation all run on your phone. The app needs the network only to download optional models when you choose to install them. An optional bring-your-own-model endpoint is off by default."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which file formats can I import?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PDF, EPUB, DOCX, Markdown and plain text, plus photos or camera scans. Scanned PDFs and paper pages are OCR'd on-device with PP-OCRv6, and OCR models are free optional downloads."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What phone do I need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Android 9 or later. 6 GB of RAM or more gives the best experience; on 4 GB devices reading, search and browsing work but generation may be slower. The chat model is a ~2.4 GB download and the embedding model is about 160 MB."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can it read scanned paper documents and scanned PDFs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. With Pro, point the camera at a page: the viewfinder detects the page border, captures automatically and lets you adjust the corners. Imported scanned PDFs are recognized page by page in batches and progress can be resumed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do backup and restore work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pro exports a single ZIP with original files, extracted text, conversations and cached OCR pages. The same screen restores it inside the app: existing items are kept, duplicates are skipped and restored documents are re-indexed. Basic exports stay free."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the answers be wrong?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Answers are generated by an on-device model and can be incomplete or inaccurate. Every answer cites its sources; verify anything important. LocalKnowShelf is not a substitute for professional advice."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </body>
 </html>
